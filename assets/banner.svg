@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Avdhut Kulkarni, AI/ML engineer and full-stack developer">
+<defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<style>.s{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:14 400;animation:f 2.8s linear infinite}@keyframes f{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}.n{animation:p 2.8s ease-in-out infinite}@keyframes p{50%{opacity:.45}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="340" rx="18" fill="#0d1117"/>
+<path d="M760 90L870 60" stroke="#30363d"/>
+<path class="s" d="M760 90L870 60" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-0.00s" />
+<path d="M760 90L870 135" stroke="#30363d"/>
+<path d="M760 90L870 205" stroke="#30363d"/>
+<path d="M760 90L870 280" stroke="#30363d"/>
+<path class="s" d="M760 90L870 280" stroke="#a78bfa" stroke-width="2.5" style="animation-delay:-0.81s" />
+<path d="M760 170L870 60" stroke="#30363d"/>
+<path d="M760 170L870 135" stroke="#30363d"/>
+<path d="M760 170L870 205" stroke="#30363d"/>
+<path class="s" d="M760 170L870 205" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-1.62s" />
+<path d="M760 170L870 280" stroke="#30363d"/>
+<path d="M760 250L870 60" stroke="#30363d"/>
+<path d="M760 250L870 135" stroke="#30363d"/>
+<path class="s" d="M760 250L870 135" stroke="#a78bfa" stroke-width="2.5" style="animation-delay:-2.43s" />
+<path d="M760 250L870 205" stroke="#30363d"/>
+<path d="M760 250L870 280" stroke="#30363d"/>
+<path d="M870 60L980 60" stroke="#30363d"/>
+<path class="s" d="M870 60L980 60" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-0.27s" />
+<path d="M870 60L980 135" stroke="#30363d"/>
+<path d="M870 60L980 205" stroke="#30363d"/>
+<path d="M870 60L980 280" stroke="#30363d"/>
+<path class="s" d="M870 60L980 280" stroke="#a78bfa" stroke-width="2.5" style="animation-delay:-1.08s" />
+<path d="M870 135L980 60" stroke="#30363d"/>
+<path d="M870 135L980 135" stroke="#30363d"/>
+<path d="M870 135L980 205" stroke="#30363d"/>
+<path class="s" d="M870 135L980 205" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-1.89s" />
+<path d="M870 135L980 280" stroke="#30363d"/>
+<path d="M870 205L980 60" stroke="#30363d"/>
+<path d="M870 205L980 135" stroke="#30363d"/>
+<path class="s" d="M870 205L980 135" stroke="#a78bfa" stroke-width="2.5" style="animation-delay:-2.70s" />
+<path d="M870 205L980 205" stroke="#30363d"/>
+<path d="M870 205L980 280" stroke="#30363d"/>
+<path d="M870 280L980 60" stroke="#30363d"/>
+<path class="s" d="M870 280L980 60" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-0.54s" />
+<path d="M870 280L980 135" stroke="#30363d"/>
+<path d="M870 280L980 205" stroke="#30363d"/>
+<path d="M870 280L980 280" stroke="#30363d"/>
+<path class="s" d="M870 280L980 280" stroke="#a78bfa" stroke-width="2.5" style="animation-delay:-1.35s" />
+<path d="M980 60L1090 170" stroke="#30363d"/>
+<path d="M980 135L1090 170" stroke="#30363d"/>
+<path d="M980 205L1090 170" stroke="#30363d"/>
+<path class="s" d="M980 205L1090 170" stroke="#5eead4" stroke-width="2.5" style="animation-delay:-2.16s" />
+<path d="M980 280L1090 170" stroke="#30363d"/>
+<circle class="n" cx="760" cy="90" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.0s"/>
+<circle class="n" cx="760" cy="170" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.2s"/>
+<circle class="n" cx="760" cy="250" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.4s"/>
+<circle class="n" cx="870" cy="60" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.5s"/>
+<circle class="n" cx="870" cy="135" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.7s"/>
+<circle class="n" cx="870" cy="205" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-0.9s"/>
+<circle class="n" cx="870" cy="280" r="12" fill="#0d1117" stroke="#5eead4" stroke-width="3" style="animation-delay:-1.1s"/>
+<circle class="n" cx="980" cy="60" r="12" fill="#0d1117" stroke="#a78bfa" stroke-width="3" style="animation-delay:-1.0s"/>
+<circle class="n" cx="980" cy="135" r="12" fill="#0d1117" stroke="#a78bfa" stroke-width="3" style="animation-delay:-1.2s"/>
+<circle class="n" cx="980" cy="205" r="12" fill="#0d1117" stroke="#a78bfa" stroke-width="3" style="animation-delay:-1.4s"/>
+<circle class="n" cx="980" cy="280" r="12" fill="#0d1117" stroke="#a78bfa" stroke-width="3" style="animation-delay:-1.6s"/>
+<circle class="n" cx="1090" cy="170" r="18" fill="#0d1117" stroke="#a78bfa" stroke-width="3" style="animation-delay:-1.5s"/>
+<text x="60" y="100" font-size="22" fill="#8b949e">&gt;&gt;&gt; model.predict("who are you?")</text>
+<text x="56" y="180" font-size="54" font-weight="700" fill="url(#t)">Avdhut Kulkarni</text>
+<text x="60" y="228" font-size="22" fill="#e6edf3">AI/ML Engineer × Full-Stack Developer</text>
+<text x="60" y="276" font-size="20" fill="#8b949e">training in Sangli, India</text><rect class="c" x="372" y="258" width="11" height="22" fill="#5eead4"/>
+</svg>
